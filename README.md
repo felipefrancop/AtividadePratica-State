@@ -97,26 +97,3 @@ cd bin
 java SistemaGestaoPedidos
 ```
 
-## Características do Padrão State
-
-- **Encapsulamento**: Cada estado encapsula seu próprio comportamento
-- **Polimorfismo**: Diferentes estados podem ter comportamentos diferentes para as mesmas operações
-- **Extensibilidade**: Fácil adicionar novos estados sem modificar o código existente
-- **Manutenibilidade**: Código organizado e fácil de manter
-
-## Exemplo de Uso
-
-```java
-// Criar um novo pedido
-Order pedido = new Order(1001, "Produto XYZ");
-pedido.exibirStatus(); // Estado: Novo
-
-// Processar o pedido
-pedido.pagar();        // Estado: Pago
-pedido.enviar();       // Estado: Enviado
-pedido.entregar();     // Estado: Entregue
-
-// Tentativas inválidas são bloqueadas
-pedido.pagar();        // Erro: pedido já entregue
-```
-
